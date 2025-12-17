@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.7.31/dist/sweetalert2.all.min.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/sweetalert2@11.7.31/dist/sweetalert2.min.css"
+    />
+
+    <title>Lixo Eletrônico</title>
+  </head>
+  <body>
+    <div class="game-board">
+      <h1>Pontuação</h1>
+      <div id="placar">0</div>
+      <audio autoplay loop id="music">
+        <source src="./img/musica.mp4" />
+      </audio>
+      <audio id="death">
+        <source src="./img/morte.mp4" />
+      </audio>
+      <div class="container">
+      <button class="btn" onclick="começa(); ">
+        <svg width="180px" height="60px" viewBox="0 0 180 60" class="border">
+          <polyline points="179,1 179,59 1,59 1,1 179,1" class="bg-line" />
+          <polyline points="179,1 179,59 1,59 1,1 179,1" class="hl-line" />
+        </svg>
+        <span>COMEÇAR<ARea></ARea></span>
+      </button>
+    </div>
+      <!-- <input type="button" onclick="começa()" /> -->
+      <img src="img/Parado_do_elemento.png" class="robo" />
+      <img src="img/cenario_11.jpg" class="cenario" />
+      <img src="img/cenario_22.jpg" class="cenario2" />
+      <img src="img/cenario_33.png" class="cenario3" />
+
+      <img src="img/obstaculo_terra.png" class="obstaculo_terra" />
+      <img src="img/obstaculo_ar.png" class="drone" />
+
+      <img src="img/obstaculo_terra.png" class="obstaculo_terra2" />
+      <img src="img/obstaculo_ar.png" class="drone2" />
+
+      <img src="img/obstaculo_terra.png" class="obstaculo_terra2_1" />
+      <img src="img/obstaculo_ar.png" class="drone2_1" />
+
+      <img src="img/obstaculo_terra.png" class="obstaculo_terra2_2" />
+      <img src="img/obstaculo_ar.png" class="drone2_2" />
+
+      <img src="img/obstaculo_terra.png" class="obstaculo_terra2_3" />
+      <img src="img/obstaculo_ar.png" class="drone2_3" />
+
+      <img src="img/obstaculo_terra.png" class="obstaculo_terra2_4" />
+      <img src="img/obstaculo_ar.png" class="drone2_4" />
+
+      <img src="img/obstaculo_terra.png" class="obstaculo_terra2_5" />
+      <img src="img/obstaculo_ar.png" class="drone2_5" />
+
+      <img src="img/obstaculo_terra.png" class="obstaculo_terra3" />
+      <img src="img/obstaculo_ar.png" class="drone3" />
+
+      <img src="img/obstaculo_terra.png" class="obstaculo_terra3_1" />
+      <img src="img/obstaculo_ar.png" class="drone3_1" />
+
+      <img src="img/obstaculo_terra.png" class="obstaculo_terra3_2" />
+      <img src="img/obstaculo_ar.png" class="drone3_2" />
+
+      <img src="img/obstaculo_terra.png" class="obstaculo_terra3_3" />
+      <img src="img/obstaculo_ar.png" class="drone3_3" />
+    </div>
+  </body>
+</html>

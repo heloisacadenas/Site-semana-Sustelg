@@ -1,0 +1,564 @@
+@import url("https://fonts.googleapis.com/css?family=Lato:100&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,
+html {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: #5ca4ea;
+  overflow: hidden;
+  font-family: "Lato", sans-serif;
+}
+
+h1,
+#placar {
+  z-index: 1;
+  font: 700 4em/1 "Chalkduster", "fantasy";
+  font-family: Chalkduster, fantasy;
+  letter-spacing: 0;
+  padding: 0.25em 0 0.325em;
+  display: block;
+  margin: 0 auto;
+  text-shadow: 0 0 80px rgba(223, 8, 8, 0.5);
+  text-align: center;
+
+  background: url(../img/animated-text-fill1.png) repeat-y;
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  -webkit-text-fill-color: transparent;
+  -webkit-animation: aitf 80s linear infinite;
+
+  -webkit-transform: translate3d(0, 0, 0);
+  -webkit-backface-visibility: hidden;
+}
+
+@-webkit-keyframes aitf {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 100% 50%;
+  }
+}
+
+.game-board {
+  width: 80%;
+  height: 520px;
+  border-bottom: 15px solid gray;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(#2a3133, #3b3e3f);
+  z-index: 1;
+}
+
+.obstaculo_terra {
+  position: absolute;
+  top: 376px;
+  width: 150px;
+  right: -500px;
+  /* animation: obstaculos-terra-animation;
+  animation-iteration-count: 5;
+  animation-duration: 4s; */
+}
+
+.obstaculo_terra2 {
+  position: absolute;
+  top: 376px;
+  width: 150px;
+  right: -500px;
+  /* animation: obstaculos-terra-animation2;
+  animation-duration: 45s; */
+}
+
+.obstaculo_terra2_1 {
+  position: absolute;
+  top: 376px;
+  width: 150px;
+  right: -500px;
+  /* animation: obstaculos-terra-animation21;
+  animation-duration: 45s; */
+}
+.obstaculo_terra2_2 {
+  position: absolute;
+  top: 376px;
+  width: 150px;
+  right: -500px;
+  /* animation: obstaculos-terra-animation22;
+  animation-duration: 45s; */
+}
+.obstaculo_terra2_3 {
+  position: absolute;
+  top: 376px;
+  width: 150px;
+  right: -500px;
+  /* animation: obstaculos-terra-animation23;
+  animation-duration: 45s; */
+}
+.obstaculo_terra2_4 {
+  position: absolute;
+  top: 376px;
+  width: 150px;
+  right: -500px;
+  /* animation: obstaculos-terra-animation24;
+  animation-duration: 45s; */
+}
+.obstaculo_terra2_5 {
+  position: absolute;
+  top: 376px;
+  width: 150px;
+  right: -500px;
+  /* animation: obstaculos-terra-animation25;
+  animation-duration: 45s; */
+}
+
+.obstaculo_terra3 {
+  position: absolute;
+  top: 376px;
+  width: 150px;
+  right: -500px;
+  /* animation: obstaculos-terra-animation3;
+  animation-duration: 45s; */
+}
+.obstaculo_terra3_1 {
+  position: absolute;
+  top: 376px;
+  width: 150px;
+  right: -500px;
+  /* animation: obstaculos-terra-animation3_1;
+  animation-duration: 45s; */
+}
+.obstaculo_terra3_2 {
+  position: absolute;
+  top: 376px;
+  width: 150px;
+  right: -500px;
+  /* animation: obstaculos-terra-animation3_2;
+  animation-duration: 45s; */
+}
+.obstaculo_terra3_3 {
+  position: absolute;
+  top: 376px;
+  width: 150px;
+  right: -500px;
+  /* animation: obstaculos-terra-animation3_3;
+  animation-duration: 45s; */
+}
+
+.drone {
+  position: absolute;
+  top: 200px;
+  width: 190px;
+  right: -500px;
+  /* animation: drone-animation infinite linear;
+  animation-iteration-count: 5;
+  animation-duration: 3s; */
+}
+.drone2 {
+  position: absolute;
+  top: 200px;
+  width: 190px;
+  right: -500px;
+  /* animation: drone-animation2;
+  animation-duration: 45s; */
+}
+.drone2_1 {
+  position: absolute;
+  top: 200px;
+  width: 190px;
+  right: -500px;
+  /* animation: drone-animation2_1;
+  animation-duration: 45s; */
+}
+.drone2_2 {
+  position: absolute;
+  top: 200px;
+  width: 190px;
+  right: -500px;
+  /* animation: drone-animation2_2;
+  animation-duration: 45s; */
+}
+.drone2_3 {
+  position: absolute;
+  top: 200px;
+  width: 190px;
+  right: -500px;
+  /* animation: drone-animation2_3;
+  animation-duration: 45s; */
+}
+.drone2_4 {
+  position: absolute;
+  top: 200px;
+  width: 190px;
+  right: -500px;
+  /* animation: drone-animation2_4;
+  animation-duration: 45s; */
+}
+.drone2_5 {
+  position: absolute;
+  top: 200px;
+  width: 190px;
+  right: -500px;
+  /* animation: drone-animation2_5;
+  animation-duration: 45s; */
+}
+
+.drone3 {
+  position: absolute;
+  top: 200px;
+  width: 190px;
+  right: -500px;
+  /* animation: drone-animation3;
+  animation-duration: 45s; */
+}
+.drone3_1 {
+  position: absolute;
+  top: 200px;
+  width: 190px;
+  right: -500px;
+  /* animation: drone-animation3_1;
+  animation-duration: 45s; */
+}
+.drone3_2 {
+  position: absolute;
+  top: 200px;
+  width: 190px;
+  right: -500px;
+  /* animation: drone-animation3_2;
+  animation-duration: 45s; */
+}
+.drone3_3 {
+  position: absolute;
+  top: 200px;
+  width: 190px;
+  right: -500px;
+  /* animation: drone-animation3_3;
+  animation-duration: 45s; */
+}
+
+.robo {
+  width: 150px;
+  position: absolute;
+  bottom: 0;
+  z-index: 1;
+}
+
+.jump {
+  animation: jump 500ms ease-out;
+}
+.container {
+  width: 400px;
+  height: 400px;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.btn {
+  width: 180px;
+  height: 60px;
+  cursor: pointer;
+  background: #4a6b8b;
+  border: 1px solid #91c9ff;
+  outline: none;
+  transition: 1s ease-in-out;
+}
+
+svg {
+  position: absolute;
+  left: 110px;
+  top: 170px;
+  fill: none;
+  stroke: #fff;
+  stroke-dasharray: 150 480;
+  stroke-dashoffset: 150;
+  transition: 1s ease-in-out;
+}
+
+.btn:hover {
+  transition: 1s ease-in-out;
+  background: #4f95da;
+}
+
+.btn:hover svg {
+  stroke-dashoffset: -480;
+}
+
+.btn span {
+  color: white;
+  font-size: 18px;
+  font-weight: 100;
+}
+
+.cenario {
+  position: absolute;
+  right: -550px;
+  top: -19px;
+  z-index: -1;
+}
+
+.cenario2 {
+  position: absolute;
+  right: -2800px;
+  top: -0px;
+  z-index: -1;
+}
+
+.cenario3 {
+  position: absolute;
+  right: -2800px;
+  top: -19px;
+  z-index: -1;
+}
+
+@keyframes drone-animation {
+  from {
+    right: -250px;
+  }
+  to {
+    right: 150%;
+  }
+}
+@keyframes drone-animation2 {
+  from {
+    right: -135000px;
+  }
+  to {
+    right: 1800%;
+  }
+}
+@keyframes drone-animation2_1 {
+  from {
+    right: -169000px;
+  }
+  to {
+    right: 1800%;
+  }
+}
+@keyframes drone-animation2_2 {
+  from {
+    right: -220000px;
+  }
+  to {
+    right: 1800%;
+  }
+}
+@keyframes drone-animation2_3 {
+  from {
+    right: -247000px;
+  }
+  to {
+    right: 1800%;
+  }
+}
+@keyframes drone-animation2_4 {
+  from {
+    right: -290000px;
+  }
+  to {
+    right: 1800%;
+  }
+}
+@keyframes drone-animation2_5 {
+  from {
+    right: -380000px;
+  }
+  to {
+    right: 1800%;
+  }
+}
+
+@keyframes drone-animation3 {
+  from {
+    right: -2000000px;
+  }
+  to {
+    right: 2000%;
+  }
+}
+@keyframes drone-animation3_1 {
+  from {
+    right: -2800000px;
+  }
+  to {
+    right: 2000%;
+  }
+}
+@keyframes drone-animation3_2 {
+  from {
+    right: -3500000px;
+  }
+  to {
+    right: 2000%;
+  }
+}
+@keyframes drone-animation3_3 {
+  from {
+    right: -5500000px;
+  }
+  to {
+    right: 3000%;
+  }
+}
+
+@keyframes obstaculos-terra-animation {
+  from {
+    right: -1000px;
+  }
+  to {
+    right: 200%;
+  }
+}
+
+@keyframes obstaculos-terra-animation2 {
+  from {
+    right: -100000px;
+  }
+  to {
+    right: 1800%;
+  }
+}
+@keyframes obstaculos-terra-animation21 {
+  from {
+    right: -149000px;
+  }
+  to {
+    right: 1800%;
+  }
+}
+@keyframes obstaculos-terra-animation22 {
+  from {
+    right: -198000px;
+  }
+  to {
+    right: 1800%;
+  }
+}
+@keyframes obstaculos-terra-animation23 {
+  from {
+    right: -257000px;
+  }
+  to {
+    right: 1800%;
+  }
+}
+@keyframes obstaculos-terra-animation24 {
+  from {
+    right: -350000px;
+  }
+  to {
+    right: 1800%;
+  }
+}
+@keyframes obstaculos-terra-animation25 {
+  from {
+    right: -420000px;
+  }
+  to {
+    right: 1800%;
+  }
+}
+
+@keyframes obstaculos-terra-animation3 {
+  from {
+    right: -1400000px;
+  }
+  to {
+    right: 2000%;
+  }
+}
+
+@keyframes obstaculos-terra-animation3_1 {
+  from {
+    right: -2400000px;
+  }
+  to {
+    right: 2000%;
+  }
+}
+
+@keyframes obstaculos-terra-animation3_2 {
+  from {
+    right: -4000000px;
+  }
+  to {
+    right: 2400%;
+  }
+}
+
+@keyframes obstaculos-terra-animation3_3 {
+  from {
+    right: -5500000px;
+  }
+  to {
+    right: 3000%;
+  }
+}
+
+@keyframes jump {
+  0% {
+    bottom: 0;
+  }
+
+  30% {
+    bottom: 350px;
+  }
+
+  40% {
+    bottom: 350px;
+  }
+
+  50% {
+    bottom: 350px;
+  }
+
+  60% {
+    bottom: 350px;
+  }
+
+  70% {
+    bottom: 350px;
+  }
+
+  100% {
+    bottom: 0;
+  }
+}
+
+@keyframes cenario-animation {
+  from {
+    right: -550px;
+  }
+  to {
+    right: 350%;
+  }
+}
+
+@keyframes cenario2-animation {
+  from {
+    right: -2800px;
+  }
+  to {
+    right: 250%;
+  }
+}
+
+@keyframes cenario3-animation {
+  from {
+    right: -5600px;
+  }
+  to {
+    right: 100%;
+  }
+}
